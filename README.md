@@ -258,9 +258,9 @@ Repository ini disusun untuk menyediakan berkas Power BI, dokumentasi dashboard,
 
 ### Akses hasil proyek
 
-**[Lihat Dashboard (PDF)](reports/Recruitment_Dashboard.pdf)**
+[Lihat Dashboard (PDF)](./Recruitment%20Analysis%20Dashboard%20-%20Zoomchart%20November%202026%20Challenge.pdf)
 
-**[Unduh File Power BI (.pbix)](dashboard/Recruitment_Analytics.pbix)**
+[Unduh File Power BI (.pbix)](./Recruitment%20Analysis%20Dashboard%20-%20Zoomchart%20November%202026%20Challenge.pbix)
 
 Berkas `.pbix` dapat dibuka menggunakan Power BI Desktop. Beberapa visual menggunakan ZoomCharts Drill Down PRO dan mungkin memerlukan lisensi yang sesuai agar seluruh fiturnya dapat ditampilkan atau digunakan di lingkungan lain.
 
